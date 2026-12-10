@@ -2,6 +2,9 @@
   "name": "mybetweentime",
   "version": "0.0.1",
   "private": true,
+  "overrides": {
+    "tar": "^8.0.0"
+  },
   "scripts": {
     "android": "react-native run-android",
     "ios": "react-native run-ios",
@@ -21,7 +24,6 @@
     "jetify": "^1.0.2",
     "lodash.memoize": "^4.1.2",
     "moment-timezone": "^0.5.33",
-    "npm": "^7.3.0",
     "react": "16.9.0",
     "react-native": "^0.63.4",
     "react-native-device-info": "^5.5.1",
